@@ -13,7 +13,7 @@ Most of what I build runs locally: language models on my own GPUs, retrieval ove
 |---|---|
 | [local-llm-agent-bench](https://github.com/Striker9000/local-llm-agent-bench) | Local models answering questions over an 812K-file catalog by writing SQL through a tool. Graded run by run. The lesson: let the database do the math. |
 | [ai-engineer-projects](https://github.com/Striker9000/ai-engineer-projects) | In progress. RAG with citations, a tool-calling receptionist, invoice extraction, a research agent and an eval harness. |
-| HydraAI | Offline AI on a USB drive: Llama 3.1 8B, a retrieval index over source documents, answers that show where they came from. The product is private; a retrieval showcase is coming. |
+| [hydraai-retrieval](https://github.com/Striker9000/hydraai-retrieval) | The retrieval pipeline from HydraAI, my offline AI on a USB drive (Llama 3.1 8B on llama.cpp). Grounded answers with sources, a Python/JS parity test, real eval numbers and screenshots. The full product is private. |
 
 ## Machine learning and deep learning
 
