@@ -37,4 +37,8 @@ I DJ as DJ Zuko, so a lot of my code ends up serving that.
 
 Earlier coursework in C++, C#, SQL, Python and web ([cpp-console-apps](https://github.com/Striker9000/cpp-console-apps), [Aquaponics](https://github.com/Striker9000/Aquaponics), [sql-database-project](https://github.com/Striker9000/sql-database-project), [software-engineering-exercises](https://github.com/Striker9000/software-engineering-exercises)), plus the sites for my events ([passport-ready](https://github.com/Striker9000/passport-ready)).
 
+## Why most of this went up at once
+
+A lot of these repos landed in December 2026. That's when I built my program boards for my AI/ML degree at UAT and had to show the code behind each objective. The work itself is older: coursework and side projects from 2025 and 2026 that lived on my own drives until then. Each README says where its project came from. From here on, the commits happen as I work.
+
 Open to remote AI engineering roles, and to relocating.
