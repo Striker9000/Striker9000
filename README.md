@@ -15,6 +15,12 @@ Most of what I build runs locally: language models on my own GPUs, retrieval ove
 | [ai-engineer-projects](https://github.com/Striker9000/ai-engineer-projects) | In progress. RAG with citations, a tool-calling receptionist, invoice extraction, a research agent and an eval harness. |
 | [hydraai-retrieval](https://github.com/Striker9000/hydraai-retrieval) | The retrieval pipeline from HydraAI, my offline AI on a USB drive (Llama 3.1 8B on llama.cpp). Grounded answers with sources, a Python/JS parity test, real eval numbers and screenshots. The full product is private. |
 
+## Trading systems
+
+| Repo | What it is |
+|---|---|
+| [hailmary-showcase](https://github.com/Striker9000/hailmary-showcase) | A public slice of HailMary, my paper options desk on Alpaca: structured event logging, health checks and 74 tests. What it trades and how it decides stay private. |
+
 ## Machine learning and deep learning
 
 | Repo | What it is |
